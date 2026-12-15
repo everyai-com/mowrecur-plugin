@@ -1,0 +1,14 @@
+{
+  "name": "mowrecur",
+  "description": "MowRecur: Plan recurring lawn care.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "mowrecur",
+      "source": "./",
+      "description": "Plan recurring lawn care: mow schedule, quote season, compare providers, build service request, care calendar, mow reminders."
+    }
+  ]
+}

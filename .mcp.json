@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mowrecur": {
+      "type": "http",
+      "url": "https://mow-recur.magicteams.ai/mcp"
+    }
+  }
+}

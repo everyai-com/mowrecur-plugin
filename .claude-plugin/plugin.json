@@ -1,0 +1,31 @@
+{
+  "name": "mowrecur",
+  "version": "1.0.0",
+  "description": "Plan recurring lawn care: mow schedule, quote season, compare providers, build service request, care calendar, mow reminders.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://mow-recur.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/mowrecur-plugin",
+  "license": "MIT",
+  "keywords": [
+    "build",
+    "calendar",
+    "care",
+    "compare",
+    "providers",
+    "quote",
+    "reminders",
+    "request",
+    "schedule",
+    "season",
+    "service",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "MowRecur",
+  "documentationUrl": "https://mow-recur.magicteams.ai/",
+  "supportUrl": "https://mow-recur.magicteams.ai/support",
+  "privacyPolicyUrl": "https://mow-recur.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://mow-recur.magicteams.ai/terms"
+}
