@@ -4,14 +4,8 @@ Plan recurring lawn care. A Claude plugin by Magicteams AI that connects the Mow
 
 Tools: Mow schedule, Quote season, Compare providers, Build service request, Care calendar, Mow reminders.
 
-- Website: https://mow-recur.magicteams.ai/
-- Privacy: https://mow-recur.magicteams.ai/privacy
-- Terms: https://mow-recur.magicteams.ai/terms
-- Support: https://mow-recur.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/mowrecur-plugin
-/plugin install mowrecur@mowrecur
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
